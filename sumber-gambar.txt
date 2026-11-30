@@ -1,0 +1,37 @@
+SUMBER GAMBAR — Website Klinik Gigi drg. Chika Auliya (Projek 1)
+==========================================
+Semua gambar diganti dari foto bawaan template dengan gambar berlisensi bebas
+dari Wikimedia Commons. Tidak ada foto pasien, foto intraoral, hasil rontgen,
+atau foto sebelum–sesudah. Ukuran sudah dioptimalkan mengikuti pedoman PPT
+Minggu 11 (slider maks. ±300 KB, galeri maks. ±150 KB).
+
+1. images/slider/ruang-praktik-modern.jpg (1920 px, 259 KB)
+   Sumber : Wikimedia Commons — "A dental chair in a dentist clinic in North Carolina, United States"
+   Halaman: https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg
+   Lisensi: CC BY 4.0
+
+2. images/slider/alat-dental-modern.jpg (1920 px, 135 KB)
+   Sumber : Wikimedia Commons — "In a dental clinic, New Orleans, 2 April 2026 - 1"
+   Halaman: https://commons.wikimedia.org/wiki/File:In_a_dental_clinic,_New_Orleans,_2_April_2026_-_1.jpg
+   Lisensi: CC BY-SA 4.0
+
+3. images/slider/gedung-klinik-chika.jpg (1920 px, 279 KB)
+   Sumber : Wikimedia Commons — "Children's Dental Clinic 1"
+   Halaman: https://commons.wikimedia.org/wiki/File:Children%27s_Dental_Clinic_1.jpg
+   Lisensi: CC BY-SA 4.0
+
+4. images/gallery/ruang-praktik-klinik-chika.jpg (1200 px, 138 KB)
+   Sumber : Wikimedia Commons — "Dental chair in a dentist clinic"
+   Halaman: https://commons.wikimedia.org/wiki/File:Dental_chair_in_a_dentist_clinic.jpg
+   Lisensi: CC BY-SA 4.0
+
+5. images/gallery/klinik-gigi-anak.jpg (1200 px, 140 KB)
+   Sumber : Wikimedia Commons — "Yumenomori Dental Clinic Isehara"
+   Halaman: https://commons.wikimedia.org/wiki/File:Yumenomori_Dental_Clinic_Isehara.jpg
+   Lisensi: CC0 (domain publik)
+
+Catatan:
+- Bagian Tips Kesehatan Gigi memakai ulang gambar klinik di atas (bukan foto orang/pasien).
+- Foto bawaan template (termasuk foto pasien di folder images/reviews) sudah dihapus.
+- Template dasar: Medic Care oleh TemplateMo (https://templatemo.com/tm-566-medic-care),
+  kredit TemplateMo tetap dipertahankan di footer sesuai ketentuan Sub-CPMK 4.5.
