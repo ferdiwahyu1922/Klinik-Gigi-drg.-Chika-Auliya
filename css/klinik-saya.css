@@ -83,16 +83,6 @@
   }
 }
 
-/* Tombol Buat Janji BEWARNA SAAT DITEKAN / saat bagiannya aktif.
-   :active = tepat saat diklik; .nav-item.active = ditambah scrollspy
-   saat pengunjung berada di bagian Buat Janji. */
-.menu-janji:active,
-.navbar-nav .nav-item.active .menu-janji {
-  background: #0b5ed7;
-  color: #ffffff !important;
-  box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.3);
-}
-
 /* Hormati pengaturan "kurangi gerakan" di perangkat pengguna.
    Blok ini WAJIB paling bawah: tanpa baris .animated-item:first-child,
    kata pertama judul besar (sehat) bisa hilang pada mode ini. */

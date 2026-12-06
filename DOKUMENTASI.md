@@ -1,4 +1,4 @@
-# Dokumentasi Website Klinik Gigi drg. Chika Auliya (Projek 1)
+# Dokumentasi Website Klinik Gigi drg. Chika Auliya
 
 Final project website klinik gigi dari template **Medic Care (TemplateMo 566)**, dikerjakan mengikuti PPT Sub-CPMK 4.4, 4.5, dan Minggu 11 (Sub-CPMK 4.6).
 

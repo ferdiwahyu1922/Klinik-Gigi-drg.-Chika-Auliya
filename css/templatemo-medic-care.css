@@ -958,8 +958,12 @@ strong {
   box-shadow: 0 12px 26px rgba(0, 0, 0, 0.3);
 }
 
-/* Skrol halaman halus (Sub-CPMK 4.5 Hands-On 3):
-   template bawaan tidak memiliki aturan ini. */
-html {
-  scroll-behavior: smooth;
+/* Kotak penanda selama link form ulasan belum dipasang */
+.form-placeholder {
+    border: 2px dashed #b6d4fe;
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 40px 20px;
+    text-align: center;
+    color: #555;
 }
